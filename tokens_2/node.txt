@@ -1,0 +1,59 @@
+web tokens:
+to validate the user with token instead of credentials
+
+
+
+
+
+
+
+Authentication:
+to verify the authenticity of the user
+
+
+
+
+
+Authorization:
+
+it checks the users authority
+
+
+
+
+const jwt=require("jsonwebtoken")
+
+jwt.sign({payload},secret_key)
+
+
+
+/getusers
+
+
+Authorization --> auth type-->bearer    --- value  
+
+
+req.headers.Authorization.split(" ")[1]
+
+jwt.decode(token)
+
+{
+    payload
+}
+
+
+
+verify:
+to verify the registered users
+
+
+verify(token,secret_key)
+
+
+
+roles
+
+developer 
+admin 
+tester 
+devops

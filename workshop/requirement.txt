@@ -1,0 +1,25 @@
+Register a user/db
+
+
+registration ->name email mob age city confirm password
+
+/register->
+1.check whether the user already exists
+2.send a otp for verification 
+
+
+
+otp->email,otp 
+/otp
+1. if otp is same register the user 
+
+
+note:encrypt the email,password,mobile
+
+
+mysql2 
+express
+nodemailer
+bcrypt
+
+

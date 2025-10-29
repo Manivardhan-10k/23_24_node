@@ -1,0 +1,28 @@
+jwt:
+sign :
+it generates a token based on payload encoded with secret_key  (expiresIn)
+decode :
+it decodes any jwt token irrespective of secret key
+
+verify:
+it verifies the signature of the token along with data
+it also verifies the expiry of the token
+
+
+strings
+numbers
+files
+
+
+
+
+BLOB-->binary large object
+
+
+multipart/formdata
+
+
+
+
+multer:
+it handles the files from the request

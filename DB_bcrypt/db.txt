@@ -1,0 +1,35 @@
+mysql2
+
+create connection
+
+
+builtin /core 
+custom/user defined 
+third party
+
+
+
+
+sql injection 
+
+passing the malicious code into the sql syntax/query
+
+
+placeholders:
+
+
+
+
+bcrypt  
+it is  a third party library 
+it used for hashing/encrypting the data
+
+genSalt:
+it defines how many times that the algorithm should run
+
+hashSync:  data,salt 
+it encrypts the data based on the salt rounds
+
+
+compareSync: data,hashed_data
+it returns a boolean value based on the data

@@ -1,0 +1,13 @@
+express-->
+it is a lightweighted framework for node
+
+nodemon-->
+node monster  it restarts the server for every change
+
+
+
+express.json()
+it is used to access the body of the request
+
+appname. use()
+it applies middleware to the entire endpoints /application

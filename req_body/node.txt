@@ -1,0 +1,6 @@
+node-->runtime environment for js
+
+
+-->create servers 
+
+-->to take req --->  process the request --> send the response 
